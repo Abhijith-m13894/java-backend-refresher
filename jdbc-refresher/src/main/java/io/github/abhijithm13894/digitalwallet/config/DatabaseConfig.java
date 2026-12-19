@@ -26,7 +26,6 @@ public class DatabaseConfig {
                         "application.properties not found"
                 );
             }
-
             properties.load(input);
 
         } catch (IOException e) {
