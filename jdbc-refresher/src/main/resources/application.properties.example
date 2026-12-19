@@ -1,0 +1,18 @@
+
+# Application Configuration
+app.name=Digital Wallet
+app.environment=development
+
+# PostgreSQL Configuration
+db.host=localhost
+db.port=5432
+db.name=digital_wallet
+db.username=postgres
+db.password=YOUR_POSTGRES_PASSWORD
+
+# Database Initialization
+db.create-if-missing=true
+
+# Schema Configuration
+db.schema.version=1
+db.schema.mismatch-policy=FAIL

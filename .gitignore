@@ -1,10 +1,6 @@
 
-# Maven
+# Maven build output
 **/target/
-!.mvn/wrapper/maven-wrapper.jar
-
-# Kotlin
-.kotlin/
 
 # IntelliJ IDEA
 .idea/
@@ -29,15 +25,15 @@
 /nbdist/
 /.nb-gradle/
 
-# Build directories
+# Other build output
 **/build/
-
-# Preserve build directories inside source folders if required
-!**/src/main/**/build/
-!**/src/test/**/build/
+out/
 
 # VS Code
 .vscode/
 
 # macOS
 .DS_Store
+
+# Local database configuration (contains credentials)
+jdbc-refresher/src/main/resources/application.properties
