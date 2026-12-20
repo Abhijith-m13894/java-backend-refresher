@@ -3,11 +3,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>io.github.abhijithm13894</groupId>
-  <artifactId>spring-refresher</artifactId>
+  <artifactId>spring-xml-config</artifactId>
   <version>1.0</version>
   <packaging>jar</packaging>
 
-  <name>spring-refresher</name>
+  <name>spring-xml-config</name>
   <url>http://maven.apache.org</url>
 
   <properties>
