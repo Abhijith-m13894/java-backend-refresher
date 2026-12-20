@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- ====================================== -->
+    <!-- 1. DEFINING SPRING BEANS               -->
+    <!-- ====================================== -->
+    <bean id="admin"
+          class="io.github.abhijithm13894.Admin"
+          primary="true"/>
+    <bean id="viewer"
+          class="io.github.abhijithm13894.Viewer"/>
+
+    <!-- ====================================== -->
+    <!-- 2. SETTER INJECTION USING REF          -->
+    <!-- ====================================== -->
+
+    <!-- Explicitly inject the bean whose ID is admin -->
+
+    <bean id="user"
+          class="io.github.abhijithm13894.User"
+          scope="singleton">
+
+        <property name="name" value="Abhijith"/>
+        <property name="userRole" ref="admin"/>
+
+    </bean>
+
+    <!-- ====================================== -->
+    <!-- 3. AUTOWIRING BY TYPE                  -->
+    <!-- ====================================== -->
+
+    <!--
+       Spring looks for a bean matching the property type:
+       UserRole.
+
+       Both Admin and Viewer implement UserRole.
+
+       Since Admin is marked primary="true",
+       Spring selects Admin.
+
+       To test this, remove the explicit userRole property
+       from the user bean above and use autowire="byType".
+    -->
+
+    <!--
+    <bean id="userByType"
+          class="io.github.abhijithm13894.User"
+          autowire="byType">
+        <property name="name" value="Abhijith"/>
+    </bean>
+    -->
+
+</beans>
